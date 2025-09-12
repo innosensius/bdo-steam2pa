@@ -37,7 +37,7 @@ It keep track if the game still running, so when it closes it can automatically 
 
 ## Download
 
-Download  [latest version](https://github.com/innosensius/bdo-steam2pa/releases/latest) or at the [release page](https://github.com/innosensius/bdo-steam2pa/releases).
+Download [latest version](https://github.com/innosensius/bdo-steam2pa/releases/latest) or at the [release page](https://github.com/innosensius/bdo-steam2pa/releases).
 
 ---
 ## How to Install
@@ -65,7 +65,7 @@ _**Note:** You can stop here if you just want to merge the game files. But, you 
 
 1. Navigate to BDO Steam Installation folder (Usually at *```C:\Program Files (x86)\Steam\steamapps\common\Black Desert Online```*).
 2. Rename the ```BlackDesertLauncher.exe``` into ```Steam_BlackDesertLauncher.exe```
-3. [Download Latest Release](https://github.com/innosensius/bdo-steam2pa/releases/latest).
+3. Download the **bdo-steam2pa** [latest release](https://github.com/innosensius/bdo-steam2pa/releases/latest).
 4. Place the ```bdo-steam2pa.zip``` into the installation folder.
 4. Unzip/Copy all the files into the installation folder.
 5. Right click ```BlackDesertLauncher.ini``` and choose "Edit" (If you're on Windows 11 choose "Edit in Notepad").
